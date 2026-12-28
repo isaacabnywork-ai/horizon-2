@@ -977,9 +977,57 @@ h1, h2, h3, h4, h5 {
   letter-spacing: 0.08em; color: #000;
 }
 .footer-bottom {
-  padding-top: 1.25rem; text-align: center;
+  padding-top: 1.4rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  text-align: center;
   font-family: var(--font-ui); font-size: 12px; font-weight: 700;
   text-transform: uppercase; letter-spacing: 5px; color: #353535;
+}
+.abny-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  background: #1b2232;
+  color: #e8ecf4;
+  padding: 0.48rem 0.95rem 0.48rem 0.72rem;
+  border-radius: 999px;
+  font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  text-transform: none;
+  box-shadow: 0 6px 18px rgba(17, 24, 39, 0.16);
+}
+.abny-hex {
+  flex-shrink: 0;
+  display: block;
+}
+.abny-text {
+  color: #e8ecf4;
+  white-space: nowrap;
+}
+.abny-link {
+  color: #7d8cff;
+  font-weight: 700;
+  text-decoration: none;
+  transition: color 0.18s ease;
+}
+.abny-link:hover {
+  color: #9eaaff;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.abny-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #2fd596;
+  box-shadow: 0 0 8px rgba(47, 213, 150, 0.75);
+  flex-shrink: 0;
+  margin-left: 0.1rem;
 }
 
 /* Native Modal Dialog */
