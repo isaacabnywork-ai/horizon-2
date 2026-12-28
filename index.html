@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maris Horizon — Smart Ocean Energy &amp; Maritime Decarbonisation</title>
+  <meta name="description" content="Saving the climate for a profitable and sustainable ocean energy. Smart energy solutions, decarbonisation pilots, and integrated energy-efficient maritime technologies.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230A0101'/%3E%3Ctext x='16' y='21' font-family='sans-serif' font-size='13' font-weight='800' fill='%23FFFFFF' text-anchor='middle'%3EM.%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700&family=Jost:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Energi-Style Minimalist Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Home">
+        <span class="brand-wordmark" id="brand-name">Maris Horizon.</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a href="#top" class="is-active">Home</a>
+        <a href="#mission-vision">About</a>
+        <a href="#initiatives">Initiatives</a>
+        <a href="#njord-calculator" id="nav-efficiency-link">Energy Tech</a>
+        <a href="#core-values">Values</a>
+        <a href="#insights">Insights</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="admin.html" class="header-cms-link" title="Open WordPress-style Admin CMS">CMS</a>
+        <button type="button" class="mobile-menu-toggle" id="mobile-menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-drawer" class="mobile-drawer" hidden>
+    <div class="mobile-drawer-backdrop" id="mobile-drawer-backdrop"></div>
+    <nav class="mobile-drawer-panel" aria-label="Mobile navigation">
+      <div class="mobile-drawer-head">
+        <span class="brand-name-mobile" id="brand-name-mobile">Maris Horizon.</span>
+        <button type="button" class="mobile-drawer-close" id="mobile-drawer-close" aria-label="Close menu">×</button>
+      </div>
+      <a href="#mission-vision" class="drawer-link">About &amp; Mission</a>
+      <a href="#initiatives" class="drawer-link">Initiatives</a>
+      <a href="#njord-calculator" class="drawer-link">Energy Efficient Tech</a>
+      <a href="#core-values" class="drawer-link">Core Values</a>
+      <a href="#insights" class="drawer-link">Insights</a>
+      <a href="#partners" class="drawer-link">Partners</a>
+      <a href="#contact" class="drawer-link">Contact</a>
+      <hr class="drawer-divider">
+      <a href="admin.html" class="pill-btn pill-btn-dark" style="width:100%; justify-content:center;">Open Admin CMS</a>
+    </nav>
+  </div>
+
+  <main id="top">
+    <!-- 1. ENERGI-STYLE OVERSIZED EDITORIAL HERO -->
+    <section class="hero-editorial" id="section-hero">
+      <div class="container hero-center">
+        <p class="hero-eyebrow" id="hero-eyebrow">Global Maritime Energy Transition</p>
+        <h1 class="hero-title" id="hero-title">Charting the course to a <span class="energi-highlight">net-zero</span> ocean horizon</h1>
+        <p class="hero-subtitle" id="hero-subtitle">Smart energy solutions, real-world pilots, and commercially viable vessel efficiency technologies that protect the planet and power sustainable returns.</p>
+
+        <div class="hero-cta-row">
+          <a href="#initiatives" class="pill-btn pill-btn-hero" id="hero-cta-primary">
+            <span id="hero-cta-primary-text">Explore Initiatives</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+          <a href="#njord-calculator" class="text-link-cta" id="hero-cta-secondary">Calculate Vessel Savings</a>
+        </div>
+      </div>
+
+      <div class="container hero-visual-wrap">
+        <div class="hero-visual-frame">
+          <img id="hero-bg-img" src="assets/hero-vessel.jpg" alt="Modern commercial ocean vessel sailing across calm deep blue sea at dawn" fetchpriority="high">
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ENERGI "ENERGY" STATS SPLIT BAND -->
+    <section class="section" id="impact-stats">
+      <div class="container">
+        <div class="section-eyebrow-rule">
+          <h4>Impact</h4>
+          <span></span>
+        </div>
+
+        <div class="energi-split-top">
+          <div class="split-left">
+            <h2 class="section-heading">Smart Energy.<br>Clean Oceans.</h2>
+            <p class="split-lead">Turning maritime decarbonisation into measurable fuel savings, emissions reductions, and long-term economic value.</p>
+          </div>
+          <div class="split-right">
+            <div class="energi-stats-grid" id="hero-stats-grid" aria-label="Key impact metrics"></div>
+            <div class="split-action">
+              <a href="#contact" class="pill-btn">Get in Touch</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. MISSION, VISION & 4 PILLARS (Energi "About Us" split) -->
+    <section class="section" id="mission-vision">
+      <div class="container">
+        <div class="section-eyebrow-rule">
+          <h4>About Us</h4>
+          <span></span>
+        </div>
+
+        <div class="mv-grid">
+          <div class="mv-copy-col">
+            <h2 class="section-heading" id="mv-section-title">Purpose &amp; Direction</h2>
+
+            <div class="mv-tabs" role="tablist" aria-label="Mission and Vision">
+              <button type="button" class="mv-tab is-active" role="tab" aria-selected="true" data-mv-tab="mission" id="mission-title">Mission</button>
+              <button type="button" class="mv-tab" role="tab" aria-selected="false" data-mv-tab="vision" id="vision-title">Vision</button>
+              <button type="button" class="mv-tab" role="tab" aria-selected="false" data-mv-tab="pillars">Strategy</button>
+            </div>
+
+            <div class="mv-panel" id="mv-panel-mission" role="tabpanel">
+              <blockquote class="mv-statement" id="mission-statement">“Saving the climate for a profitable and sustainable ocean energy”</blockquote>
+              <p class="mv-support" id="mission-support"></p>
+            </div>
+
+            <div class="mv-panel" id="mv-panel-vision" role="tabpanel" hidden>
+              <blockquote class="mv-statement" id="vision-statement">“To lead the global transition towards a cleaner, smarter, and carbon-neutral future through innovative, sustainable, and economically viable energy solutions”</blockquote>
+              <p class="mv-support" id="vision-support"></p>
+            </div>
+
+            <div class="mv-panel" id="mv-panel-pillars" role="tabpanel" hidden>
+              <div class="pillars-row" id="pillars-row"></div>
+            </div>
+
+            <div class="split-action">
+              <a href="#core-values" class="pill-btn">Our Core Values</a>
+            </div>
+          </div>
+
+          <div class="mv-media-col">
+            <div class="rounded-media-6">
+              <img src="assets/green-port.jpg" alt="Sustainable green energy smart maritime port">
+            </div>
+            <div class="mv-caption-strip">
+              <div>
+                <strong>Global Hub</strong>
+                <span>Neutral Maritime Coalition</span>
+              </div>
+              <div>
+                <strong>2050 Path</strong>
+                <span>Net-Zero Shipping Aligned</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. OUR INITIATIVES (4 GCMD Tabs + Integrated Njord Scope) -->
+    <section class="section" id="initiatives">
+      <div class="container">
+        <div class="section-eyebrow-rule">
+          <h4>Our Initiatives</h4>
+          <span></span>
+        </div>
+
+        <div class="initiatives-head">
+          <h2 class="section-heading">Piloting the path to net-zero shipping</h2>
+          <p class="split-lead">Four integrated programmes uniting zero-carbon fuels, drop-in green fuel assurance, onboard carbon capture, and Njord-powered energy efficiency technologies.</p>
+        </div>
+
+        <div class="tabs-shell">
+          <div class="initiatives-tablist" role="tablist" aria-label="Decarbonisation Initiatives" id="initiatives-tablist"></div>
+          <div class="initiatives-panels" id="initiatives-panels"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. ENERGI SIGNATURE 2-ROW MARQUEE -->
+    <section class="marquee-band" aria-hidden="true">
+      <div class="marquee-track marquee-outline">
+        <span>OCEAN ENERGY • DECARBONISATION • NET ZERO • CLEAN PROPULSION •&nbsp;</span>
+        <span>OCEAN ENERGY • DECARBONISATION • NET ZERO • CLEAN PROPULSION •&nbsp;</span>
+      </div>
+      <div class="marquee-track marquee-solid">
+        <span>SMART SHIPPING • GREEN FUELS • ENERGY EFFICIENCY • SUSTAINABLE PROFIT •&nbsp;</span>
+        <span>SMART SHIPPING • GREEN FUELS • ENERGY EFFICIENCY • SUSTAINABLE PROFIT •&nbsp;</span>
+      </div>
+    </section>
+
+    <!-- 6. EIGHT CORE VALUES (Minimal Energi Tiles + Wide Spotlight) -->
+    <section class="section" id="core-values">
+      <div class="container">
+        <div class="section-eyebrow-rule">
+          <h4>Core Values</h4>
+          <span></span>
+        </div>
+
+        <div class="section-header-split">
+          <h2 class="section-heading">Eight principles guiding every decision</h2>
+          <p class="split-lead">Select any tile to inspect the values driving our technology pilots, capital decisions, and global partnerships.</p>
+        </div>
+
+        <div class="values-showcase">
+          <div class="values-grid" id="values-grid" role="tablist" aria-label="Core Values"></div>
+          <div class="value-spotlight" id="value-spotlight" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. ENERGI-STYLE LATEST INSIGHTS (Top Hairline Editorial Grid) -->
+    <section class="section" id="insights">
+      <div class="container">
+        <div class="section-eyebrow-rule">
+          <h4>Latest News</h4>
+          <span></span>
+        </div>
+
+        <div class="section-header-split">
+          <h2 class="section-heading">Pilots, Case Studies &amp; Insights</h2>
+          <div class="filter-pills" id="post-filters" role="group" aria-label="Filter insights by category">
+            <button type="button" class="filter-pill is-active" data-filter="All">All</button>
+            <button type="button" class="filter-pill" data-filter="Case Study">Case Study</button>
+            <button type="button" class="filter-pill" data-filter="Pilot Report">Pilot Report</button>
+            <button type="button" class="filter-pill" data-filter="Insights">Insights</button>
+          </div>
+        </div>
+
+        <div class="posts-grid" id="posts-grid"></div>
+      </div>
+    </section>
+
+    <!-- 8. PARTNERS & TESTIMONIALS (Energi Editorial Style) -->
+    <section class="section" id="partners">
+      <div class="container">
+        <div class="section-eyebrow-rule">
+          <h4>Ecosystem &amp; Voices</h4>
+          <span></span>
+        </div>
+
+        <div class="partners-head">
+          <h2 class="section-heading">Uniting industry leaders across the ocean value chain</h2>
+        </div>
+
+        <div class="partners-grid" id="partners-grid"></div>
+        <div class="testimonials-grid" id="testimonials-grid"></div>
+      </div>
+    </section>
+
+    <!-- 9. ENERGI "COLLABORATION — Let's work together." -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-eyebrow-rule">
+          <h4>Collaboration</h4>
+          <span></span>
+        </div>
+
+        <div class="contact-layout">
+          <div class="contact-info">
+            <h2 class="collab-title">Let’s work <span class="energi-highlight">together</span>.</h2>
+            <p class="split-lead">Ready to reduce fuel costs, meet FuelEU &amp; CII targets, or partner on clean ocean energy pilots? Connect with our team.</p>
+
+            <ul class="contact-meta-list">
+              <li>
+                <span class="meta-label">Email</span>
+                <a id="contact-email" href="mailto:partnerships@marishorizon.org">partnerships@marishorizon.org</a>
+              </li>
+              <li>
+                <span class="meta-label">Phone</span>
+                <span id="contact-phone">+65 6123 4567</span>
+              </li>
+              <li>
+                <span class="meta-label">Headquarters</span>
+                <span id="contact-address">Maritime Innovation Tower, Harbourfront, Global Ocean Hub</span>
+              </li>
+            </ul>
+          </div>
+
+          <form class="contact-form-card" id="partner-contact-form">
+            <h3>Start a Conversation</h3>
+            <p class="form-note">Delivered straight to Admin Panel → Inquiries.</p>
+            <div class="form-row-2">
+              <div class="field">
+                <label for="cf-name">Full Name *</label>
+                <input type="text" id="cf-name" name="name" required placeholder="Jane Doe">
+              </div>
+              <div class="field">
+                <label for="cf-org">Organisation *</label>
+                <input type="text" id="cf-org" name="organization" required placeholder="Maritime Corp">
+              </div>
+            </div>
+            <div class="form-row-2">
+              <div class="field">
+                <label for="cf-email">Work Email *</label>
+                <input type="email" id="cf-email" name="email" required placeholder="name@company.com">
+              </div>
+              <div class="field">
+                <label for="cf-type">Area of Interest</label>
+                <select id="cf-type" name="type">
+                  <option value="Vessel Assessment">Njord Vessel Assessment</option>
+                  <option value="Strategic Partnership">Strategic Partnership</option>
+                  <option value="Pilot Collaboration">Pilot / Technology Trial</option>
+                  <option value="Compliance Advisory">FuelEU / EU ETS Compliance</option>
+                  <option value="General Inquiry">General Inquiry</option>
+                </select>
+              </div>
+            </div>
+            <div class="field">
+              <label for="cf-message">How can we help? *</label>
+              <textarea id="cf-message" name="message" rows="3" required placeholder="Tell us about your fleet or decarbonisation goals..."></textarea>
+            </div>
+            <button type="submit" class="pill-btn pill-btn-hero" style="width:100%; justify-content:center;">Let’s Talk <span aria-hidden="true">↗</span></button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ENERGI-STYLE MINIMALIST FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <span class="footer-wordmark" id="footer-brand-name">Maris Horizon.</span>
+        <form class="newsletter-form" id="newsletter-form">
+          <label for="nl-email" class="sr-only">Email address</label>
+          <input type="email" id="nl-email" required placeholder="Subscribe with work email">
+          <button type="submit" class="pill-btn pill-btn-sm">Join</button>
+        </form>
+        <a href="admin.html" class="footer-admin-link">Admin CMS ↗</a>
+      </div>
+      <div class="footer-bottom">
+        <span id="footer-copyright">© MARIS HORIZON 2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Native Modal Dialog for Article / Case Study Reader -->
+  <dialog id="article-dialog" class="modal-dialog" closedby="any" aria-labelledby="article-dialog-title">
+    <div class="modal-inner">
+      <div class="modal-media-wrap">
+        <img id="article-dialog-img" src="assets/wind-ship.jpg" alt="">
+        <button type="button" class="modal-close-btn" id="article-dialog-close" aria-label="Close article">×</button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-meta">
+          <span class="badge" id="article-dialog-cat">Case Study</span>
+          <span class="modal-date" id="article-dialog-date"></span>
+        </div>
+        <h2 id="article-dialog-title">Article Title</h2>
+        <p id="article-dialog-excerpt" class="modal-excerpt"></p>
+        <div id="article-dialog-content" class="modal-text"></div>
+        <div class="modal-actions">
+          <a href="#contact" class="pill-btn pill-btn-dark" id="article-dialog-cta">Discuss This Pilot</a>
+          <form method="dialog">
+            <button type="submit" class="pill-btn pill-btn-sm">Close</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <div id="site-toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/cms-data.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>
