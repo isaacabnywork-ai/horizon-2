@@ -32,9 +32,20 @@
     showToast._t = setTimeout(() => { el.hidden = true; }, 3200);
   }
 
+  function pushPreview(scrollSection) {
+    const frame = document.getElementById('live-preview-frame');
+    if (!frame || !frame.contentWindow) return;
+    frame.contentWindow.postMessage({
+      type: 'maris-cms-preview',
+      data: cms,
+      scrollTo: scrollSection || null
+    }, '*');
+  }
+
   function markDirty() {
     const b = document.getElementById('unsaved-badge');
     if (b) b.hidden = false;
+    pushPreview();
   }
 
   function publishAll() {
@@ -42,6 +53,7 @@
     const b = document.getElementById('unsaved-badge');
     if (b) b.hidden = true;
     updateTopbarMeta();
+    pushPreview();
     showToast('Published! All changes are live.');
   }
 
@@ -64,6 +76,8 @@
     });
     document.getElementById('wp-sidebar')?.classList.remove('is-open');
     renderView();
+    const sectionMap = { home: 'home', about: 'about', technologies: 'technologies', settings: 'contact', customizer: 'home' };
+    if (sectionMap[view]) pushPreview(sectionMap[view]);
   }
 
   function mediaOptionsHTML(selectedUrl) {
@@ -412,6 +426,36 @@
     document.querySelectorAll('.wp-menu-item').forEach((btn) => btn.addEventListener('click', () => switchView(btn.dataset.view)));
     document.getElementById('btn-publish-all')?.addEventListener('click', publishAll);
     document.getElementById('admin-menu-toggle')?.addEventListener('click', () => document.getElementById('wp-sidebar')?.classList.toggle('is-open'));
+
+    // Side-by-side Live Preview controls
+    const shell = document.getElementById('wp-shell');
+    const toggleBtn = document.getElementById('btn-toggle-preview');
+    const stage = document.getElementById('wp-preview-stage');
+    const frame = document.getElementById('live-preview-frame');
+
+    toggleBtn?.addEventListener('click', () => {
+      const open = shell.classList.toggle('has-preview');
+      toggleBtn.textContent = open ? 'Hide Preview' : 'Show Preview';
+      toggleBtn.setAttribute('aria-pressed', String(open));
+      if (open) pushPreview();
+    });
+
+    document.querySelectorAll('.wp-device-btn[data-device]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.wp-device-btn[data-device]').forEach((b) => b.classList.remove('is-active'));
+        btn.classList.add('is-active');
+        stage.classList.remove('is-tablet', 'is-mobile');
+        if (btn.dataset.device === 'tablet') stage.classList.add('is-tablet');
+        if (btn.dataset.device === 'mobile') stage.classList.add('is-mobile');
+      });
+    });
+
+    document.getElementById('btn-refresh-preview')?.addEventListener('click', () => {
+      if (frame) frame.src = 'index.html?t=' + Date.now();
+    });
+
+    frame?.addEventListener('load', () => pushPreview());
+
     switchView(currentView);
   });
 })();

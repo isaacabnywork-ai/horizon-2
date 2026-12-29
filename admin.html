@@ -27,11 +27,12 @@
 
     <div class="wp-topbar-right">
       <span class="wp-saved-time" id="last-saved-label">Synced</span>
+      <button type="button" class="wp-btn wp-btn-secondary wp-btn-sm" id="btn-toggle-preview" aria-pressed="true" title="Toggle live side-by-side preview">Hide Preview</button>
       <button type="button" class="wp-btn wp-btn-primary" id="btn-publish-all">Publish Changes</button>
     </div>
   </header>
 
-  <div class="wp-shell">
+  <div class="wp-shell has-preview" id="wp-shell">
     <aside class="wp-sidebar" id="wp-sidebar" aria-label="CMS navigation">
       <nav class="wp-menu">
         <button type="button" class="wp-menu-item is-active" data-view="dashboard">
@@ -75,6 +76,24 @@
     </aside>
 
     <main class="wp-main" id="wp-main"></main>
+
+    <aside class="wp-preview-pane" id="wp-preview-pane" aria-label="Live website preview">
+      <div class="wp-preview-toolbar">
+        <div class="wp-preview-title">
+          <span class="wp-live-dot" aria-hidden="true"></span>
+          <span>Live Preview</span>
+        </div>
+        <div class="wp-preview-controls">
+          <button type="button" class="wp-device-btn is-active" data-device="desktop" title="Desktop view">Desktop</button>
+          <button type="button" class="wp-device-btn" data-device="tablet" title="Tablet view">Tablet</button>
+          <button type="button" class="wp-device-btn" data-device="mobile" title="Mobile view">Mobile</button>
+          <button type="button" class="wp-device-btn" id="btn-refresh-preview" title="Reload preview">↻</button>
+        </div>
+      </div>
+      <div class="wp-preview-stage" id="wp-preview-stage">
+        <iframe id="live-preview-frame" src="index.html" title="Live website preview"></iframe>
+      </div>
+    </aside>
   </div>
 
   <div id="admin-toast" class="admin-toast" role="status" aria-live="polite" hidden></div>

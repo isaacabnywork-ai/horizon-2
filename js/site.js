@@ -292,6 +292,17 @@
         showToast('Site updated live from Admin Panel.');
       }
     });
+
+    // Live side-by-side iframe preview updates from admin.html (before publishing)
+    window.addEventListener('message', (e) => {
+      if (e.data && e.data.type === 'maris-cms-preview' && e.data.data) {
+        cms = e.data.data;
+        renderSite();
+        if (e.data.scrollTo) {
+          document.getElementById(e.data.scrollTo)?.scrollIntoView({ behavior: 'smooth' });
+        }
+      }
+    });
   }
 
   document.addEventListener('DOMContentLoaded', () => {

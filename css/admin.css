@@ -584,3 +584,114 @@ a {
     display: none;
   }
 }
+
+/* ==========================================================================
+   Side-by-Side Live Preview Pane
+   ========================================================================== */
+.wp-shell.has-preview .wp-main {
+  margin-right: clamp(380px, 44vw, 680px);
+  max-width: none;
+  padding: 1.25rem 1.35rem 3rem;
+}
+
+.wp-preview-pane {
+  position: fixed;
+  top: var(--wp-topbar-h);
+  right: 0;
+  bottom: 0;
+  width: clamp(380px, 44vw, 680px);
+  background: #e5e7eb;
+  border-left: 1px solid var(--wp-border-strong);
+  display: none;
+  flex-direction: column;
+  z-index: 110;
+}
+.wp-shell.has-preview .wp-preview-pane {
+  display: flex;
+}
+
+.wp-preview-toolbar {
+  height: 44px;
+  padding: 0 0.85rem;
+  background: #ffffff;
+  border-bottom: 1px solid var(--wp-border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+.wp-preview-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--wp-dark);
+}
+.wp-live-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #16a34a;
+  box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.18);
+}
+.wp-preview-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+.wp-device-btn {
+  border: 1px solid var(--wp-border);
+  background: #f6f7f7;
+  color: var(--wp-text);
+  font-family: inherit;
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 0.24rem 0.55rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.wp-device-btn:hover {
+  background: #e9ebec;
+}
+.wp-device-btn.is-active {
+  background: var(--wp-dark);
+  border-color: var(--wp-dark);
+  color: #ffffff;
+}
+
+.wp-preview-stage {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  padding: 0.6rem;
+  overflow: auto;
+}
+.wp-preview-stage iframe {
+  width: 100%;
+  height: 100%;
+  border: 1px solid var(--wp-border-strong);
+  border-radius: 6px;
+  background: #ffffff;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  transition: width 0.25s ease;
+}
+.wp-preview-stage.is-tablet iframe {
+  width: 768px;
+  max-width: 100%;
+}
+.wp-preview-stage.is-mobile iframe {
+  width: 390px;
+  max-width: 100%;
+}
+
+@media (max-width: 1120px) {
+  .wp-shell.has-preview .wp-main {
+    margin-right: 0;
+  }
+  .wp-preview-pane {
+    display: none !important;
+  }
+}
