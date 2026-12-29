@@ -47,7 +47,7 @@
     const titleEl = document.getElementById('hero-title');
     if (titleEl) {
       titleEl.innerHTML = esc(cms.hero.title).replace(
-        /(net-zero|ocean|clean|smart|sustainable)/i,
+        /(profitable|net-zero|ocean|clean|smart|sustainable)/i,
         '<span class="energi-highlight">$1</span>'
       );
     }

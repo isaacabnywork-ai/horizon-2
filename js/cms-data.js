@@ -7,18 +7,18 @@
 (function (global) {
   'use strict';
 
-  const STORAGE_KEY = 'smart_energy_cms_v4';
+  const STORAGE_KEY = 'smart_energy_cms_v5';
   const INQUIRIES_KEY = 'smart_energy_inquiries_v1';
 
   const DEFAULT_CMS_DATA = {
     meta: {
-      version: '4.0.0',
+      version: '5.0.0',
       lastUpdated: new Date().toISOString()
     },
     brand: {
       name: 'Smart Energy Solutions',
       fullName: 'Smart Energy Solutions Marine Services Ltd.',
-      tagline: 'Marine Energy Efficiency & Decarbonisation',
+      tagline: 'Smarter energy. Lower fuel. Profitable shipping.',
       logoInitials: 'SES',
       adminBarEnabled: false
     },
@@ -41,7 +41,7 @@
     },
     hero: {
       eyebrow: 'Smart Energy Solutions Marine Services Ltd.',
-      title: 'Charting the course to a net-zero ocean horizon',
+      title: 'Smarter energy. Lower fuel. Profitable shipping.',
       subtitle: 'Practical wind propulsion, Pay-As-You-Save financing, and smart electrical integration—cutting maritime fuel consumption and emissions with measurable commercial returns.',
       primaryCtaLabel: 'Energy Technologies',
       primaryCtaHref: '#technologies',
