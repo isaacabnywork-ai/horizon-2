@@ -244,21 +244,39 @@
 
     // Active nav pill tracking on scroll
     const navLinks = Array.from(document.querySelectorAll('.primary-nav a'));
-    const sections = ['home', 'about', 'technologies', 'contact']
-      .map((id) => document.getElementById(id))
-      .filter(Boolean);
+    const sectionOrder = [
+      { navId: 'home', el: document.getElementById('section-hero') },
+      { navId: 'about', el: document.getElementById('about') },
+      { navId: 'technologies', el: document.getElementById('technologies') },
+      { navId: 'contact', el: document.getElementById('contact') }
+    ].filter((s) => s.el);
 
-    if ('IntersectionObserver' in window) {
-      const obs = new IntersectionObserver((entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            const id = entry.target.id;
-            navLinks.forEach((a) => a.classList.toggle('is-active', a.getAttribute('href') === `#${id}`));
-          }
-        });
-      }, { rootMargin: '-30% 0px -55% 0px' });
-      sections.forEach((sec) => obs.observe(sec));
-    }
+    const setActiveNav = (navId) => {
+      navLinks.forEach((a) => a.classList.toggle('is-active', a.getAttribute('href') === `#${navId}`));
+    };
+
+    const updateActiveNav = () => {
+      const marker = window.scrollY + 180;
+      let current = 'home';
+      for (const sec of sectionOrder) {
+        const top = sec.el.getBoundingClientRect().top + window.scrollY;
+        if (top <= marker) current = sec.navId;
+      }
+      // If scrolled to the very bottom, highlight Contact
+      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 20) {
+        current = 'contact';
+      }
+      setActiveNav(current);
+    };
+
+    window.addEventListener('scroll', updateActiveNav, { passive: true });
+    updateActiveNav();
+    navLinks.forEach((a) => {
+      a.addEventListener('click', () => {
+        const target = (a.getAttribute('href') || '').replace('#', '');
+        if (target) setActiveNav(target);
+      });
+    });
 
     // Mobile drawer
     const drawer = document.getElementById('mobile-drawer');
