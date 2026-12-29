@@ -48,7 +48,7 @@
     if (titleEl) {
       let formatted = esc(cms.hero.title);
       if (/lower fuel\.?\s+profitable/i.test(formatted)) {
-        formatted = formatted.replace(/(lower fuel\.?)\s+(profitable)/i, '<span class="energi-highlight">$1</span><br>$2');
+        formatted = formatted.replace(/^(.*?)(lower fuel\.?)\s+(profitable)/i, '<span class="hero-line-1">$1<span class="energi-highlight">$2</span></span><br>$3');
       } else {
         formatted = formatted.replace(
           /(lower fuel|profitable|net-zero|ocean|clean|smart|sustainable)/i,

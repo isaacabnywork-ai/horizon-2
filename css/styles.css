@@ -292,7 +292,7 @@ h1, h2, h3, h4, h5 {
 }
 .hero-center {
   text-align: center;
-  max-width: 960px;
+  max-width: 1120px;
 }
 .hero-eyebrow {
   margin: 0 0 1.25rem;
@@ -304,12 +304,21 @@ h1, h2, h3, h4, h5 {
   color: var(--muted);
 }
 .hero-title {
-  font-size: clamp(2.7rem, 6.2vw, 5.5rem);
+  font-size: clamp(2.15rem, 5vw, 4.35rem);
   font-weight: 600;
-  line-height: 1.08;
-  letter-spacing: -0.05em;
+  line-height: 1.12;
+  letter-spacing: -0.045em;
   color: #000000;
   margin-bottom: 1.4rem;
+}
+.hero-line-1 {
+  display: inline-block;
+  white-space: nowrap;
+}
+@media (max-width: 640px) {
+  .hero-line-1 {
+    white-space: normal;
+  }
 }
 .hero-subtitle {
   max-width: 650px;
