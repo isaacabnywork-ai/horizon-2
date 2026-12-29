@@ -997,6 +997,14 @@ h1, h2, h3, h4, h5 {
   font-family: var(--font-ui); font-size: 12px; font-weight: 700;
   text-transform: uppercase; letter-spacing: 3px; color: #353535;
 }
+@media (max-width: 768px) {
+  .footer-bottom {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+}
 .abny-badge {
   display: inline-flex;
   align-items: center;
