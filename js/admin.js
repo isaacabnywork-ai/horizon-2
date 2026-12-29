@@ -58,8 +58,10 @@
   }
 
   function updateTopbarMeta() {
-    document.getElementById('topbar-initials').textContent = cms.brand.logoInitials || 'SES';
-    document.getElementById('topbar-site-name').textContent = cms.brand.name || 'Site Admin';
+    const ti = document.getElementById('topbar-initials');
+    if (ti) ti.textContent = cms.brand.logoInitials || 'SES';
+    const ts = document.getElementById('topbar-site-name');
+    if (ts) ts.textContent = cms.brand.name || 'Site Admin';
     const newCount = inquiries.filter((i) => i.status === 'New').length;
     document.getElementById('sidebar-inq-count').textContent = String(newCount);
     const savedEl = document.getElementById('last-saved-label');

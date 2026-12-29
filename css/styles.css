@@ -1272,3 +1272,32 @@ dialog::backdrop { background: rgba(0, 0, 0, 0.55); backdrop-filter: blur(4px); 
     grid-template-columns: 1fr;
   }
 }
+
+/* Smart Energy Official Logo Image Sizing */
+.brand {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+.brand-logo-img {
+  height: 50px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+.brand-logo-mobile {
+  height: 40px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+.footer-logo-img {
+  height: 46px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+@media (max-width: 580px) {
+  .brand-logo-img { height: 38px; }
+  .footer-logo-img { height: 38px; }
+}
