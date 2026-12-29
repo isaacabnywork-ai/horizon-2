@@ -1089,3 +1089,184 @@ dialog::backdrop { background: rgba(0, 0, 0, 0.55); backdrop-filter: blur(4px); 
   .value-spotlight { grid-template-columns: 1fr; gap: 1rem; }
   .spotlight-badge-box { width: 60px; height: 60px; font-size: 1.2rem; }
 }
+
+/* ==========================================================================
+   Streamlined 4-Tab Layout — Vision/Mission/Value Prop, About Hurdles,
+   3 Energy Technology Tabs & Clean Footer Nav
+   ========================================================================== */
+
+.statements-wrap {
+  margin-top: 2.5rem;
+}
+.statements-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+.statement-card {
+  background: var(--surface);
+  border-radius: 16px;
+  padding: 1.8rem 1.65rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+.statement-card-featured {
+  background: var(--navy);
+  color: #FFFFFF;
+}
+.statement-num {
+  font-family: var(--font-ui);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+}
+.statement-card-featured .statement-num {
+  color: rgba(255, 255, 255, 0.58);
+}
+.statement-card h2 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #000000;
+  letter-spacing: -0.02em;
+}
+.statement-card-featured h2 {
+  color: #FFFFFF;
+}
+.statement-card p {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.62;
+  color: rgba(0, 0, 0, 0.74);
+}
+.statement-card-featured p {
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 1.05rem;
+  font-weight: 500;
+}
+
+/* About Section & 2 Key Hurdles */
+.about-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 3rem;
+  align-items: center;
+  margin-bottom: 2.25rem;
+}
+.about-lead {
+  font-size: 1.04rem;
+  line-height: 1.72;
+  color: rgba(0, 0, 0, 0.8);
+  margin: 1.25rem 0 1.2rem;
+}
+.about-cii-callout {
+  margin: 0 0 1.2rem;
+  padding: 1rem 1.25rem;
+  background: var(--surface);
+  border-left: 3px solid var(--navy);
+  border-radius: 0 10px 10px 0;
+  font-size: 0.96rem;
+  font-weight: 500;
+  color: #0A0A0A;
+  line-height: 1.6;
+}
+.about-transition {
+  margin: 0;
+  font-size: 0.96rem;
+  font-weight: 600;
+  color: #000000;
+}
+.hurdles-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.4rem;
+}
+.hurdle-card {
+  border: 1px solid var(--hairline);
+  border-top: 2px solid #000000;
+  border-radius: 0 0 14px 14px;
+  padding: 1.6rem 1.7rem;
+  background: #FFFFFF;
+}
+.hurdle-num {
+  font-family: var(--font-ui);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  display: block;
+  margin-bottom: 0.45rem;
+}
+.hurdle-card h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #000000;
+  margin-bottom: 0.55rem;
+}
+.hurdle-card p {
+  margin: 0;
+  font-size: 0.94rem;
+  line-height: 1.65;
+  color: rgba(0, 0, 0, 0.72);
+}
+
+/* 3 Energy Tech Tabs Styling */
+.tab-index {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  margin-right: 0.4rem;
+  color: var(--muted);
+}
+.initiative-tab[aria-selected="true"] .tab-index {
+  color: var(--accent);
+}
+.tech-benefits-block {
+  margin: 1.3rem 0 1.15rem;
+}
+.tech-subhead {
+  font-family: var(--font-ui);
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+  margin: 0 0 0.75rem;
+}
+.initiative-desc p {
+  margin: 0 0 0.85rem;
+}
+.initiative-desc p:last-child {
+  margin-bottom: 0;
+}
+.initiative-mini-metrics {
+  margin-top: 0;
+  padding-top: 1rem;
+  border-top: 1px solid var(--hairline);
+}
+
+/* Footer Inline Nav */
+.footer-inline-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.4rem;
+  font-family: var(--font-ui);
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #222222;
+}
+.footer-inline-nav a:hover {
+  color: var(--accent);
+}
+
+@media (max-width: 960px) {
+  .statements-grid,
+  .about-grid,
+  .hurdles-grid {
+    grid-template-columns: 1fr;
+  }
+}
