@@ -46,10 +46,16 @@
     setText('hero-eyebrow', cms.hero.eyebrow);
     const titleEl = document.getElementById('hero-title');
     if (titleEl) {
-      titleEl.innerHTML = esc(cms.hero.title).replace(
-        /(profitable|net-zero|ocean|clean|smart|sustainable)/i,
-        '<span class="energi-highlight">$1</span>'
-      );
+      let formatted = esc(cms.hero.title);
+      if (/lower fuel\.?\s+profitable/i.test(formatted)) {
+        formatted = formatted.replace(/(lower fuel\.?)\s+(profitable)/i, '<span class="energi-highlight">$1</span><br>$2');
+      } else {
+        formatted = formatted.replace(
+          /(lower fuel|profitable|net-zero|ocean|clean|smart|sustainable)/i,
+          '<span class="energi-highlight">$1</span>'
+        );
+      }
+      titleEl.innerHTML = formatted;
     }
     setText('hero-subtitle', cms.hero.subtitle);
     setText('hero-cta-primary-text', cms.hero.primaryCtaLabel);
