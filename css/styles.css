@@ -979,12 +979,14 @@ h1, h2, h3, h4, h5 {
 .footer-bottom {
   padding-top: 1.4rem;
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
   align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
   gap: 1rem;
-  text-align: center;
+  text-align: left;
   font-family: var(--font-ui); font-size: 12px; font-weight: 700;
-  text-transform: uppercase; letter-spacing: 5px; color: #353535;
+  text-transform: uppercase; letter-spacing: 3px; color: #353535;
 }
 .abny-badge {
   display: inline-flex;
