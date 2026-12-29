@@ -11,10 +11,10 @@
   let currentView = location.hash.replace('#', '') || 'dashboard';
 
   const PRESETS = [
+    { name: 'Smart Energy Brand', primaryNavy: '#662D90', secondaryTeal: '#239C56', accentEmerald: '#239C56', accentGold: '#FFD93D', surfaceLight: '#F7F5FA' },
     { name: 'Energi Editorial', primaryNavy: '#0A0101', secondaryTeal: '#04022C', accentEmerald: '#3344DD', accentGold: '#ABA234', surfaceLight: '#F7F7F7' },
     { name: 'Oceanic Authority', primaryNavy: '#071C2E', secondaryTeal: '#0B4F6C', accentEmerald: '#0F9D8F', accentGold: '#D99B26', surfaceLight: '#F4F7FA' },
-    { name: 'Nordic Maritime', primaryNavy: '#0A2540', secondaryTeal: '#1B5E7A', accentEmerald: '#00A896', accentGold: '#E0A458', surfaceLight: '#F2F6F9' },
-    { name: 'Emerald Transition', primaryNavy: '#062C2B', secondaryTeal: '#0E5C53', accentEmerald: '#18A979', accentGold: '#D4A338', surfaceLight: '#F2F8F6' }
+    { name: 'Nordic Maritime', primaryNavy: '#0A2540', secondaryTeal: '#1B5E7A', accentEmerald: '#00A896', accentGold: '#E0A458', surfaceLight: '#F2F6F9' }
   ];
 
   function esc(str) {

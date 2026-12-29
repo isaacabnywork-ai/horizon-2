@@ -1301,3 +1301,222 @@ dialog::backdrop { background: rgba(0, 0, 0, 0.55); backdrop-filter: blur(4px); 
   .brand-logo-img { height: 38px; }
   .footer-logo-img { height: 38px; }
 }
+
+/* ==========================================================================
+   Smart Energy Brand Palette Override
+   Font color: #662D90 | Contrast & Styling: #239C56 & #FFD93D
+   ========================================================================== */
+:root {
+  --navy: #662D90;
+  --teal-dark: #239C56;
+  --accent: #239C56;
+  --gold: #FFD93D;
+  --sky-end: #239C56;
+  --surface: #F7F5FA;
+  --ink: #662D90;
+  --body-ink: #662D90;
+  --muted: rgba(102, 45, 144, 0.78);
+  --muted-soft: rgba(102, 45, 144, 0.58);
+  --rule: rgba(102, 45, 144, 0.35);
+  --hairline: rgba(102, 45, 144, 0.16);
+  --sand-hover: rgba(255, 217, 61, 0.25);
+}
+
+body {
+  color: var(--body-ink);
+}
+
+h1, h2, h3, h4, h5,
+.hero-title,
+.section-heading,
+.collab-title,
+.initiative-copy h3,
+.statement-card h2,
+.hurdle-card h3,
+.mini-metric strong,
+.contact-meta-list a,
+.contact-meta-list span:last-child,
+.contact-form-card h3,
+.field label {
+  color: #662D90;
+}
+
+.hero-subtitle,
+.about-lead,
+.about-transition,
+.initiative-summary,
+.statement-card p,
+.hurdle-card p,
+.split-lead {
+  color: rgba(102, 45, 144, 0.86);
+}
+
+.hero-eyebrow {
+  color: #239C56;
+}
+
+.primary-nav a {
+  color: #662D90;
+}
+.primary-nav a:hover {
+  background: rgba(255, 217, 61, 0.32);
+  color: #662D90;
+}
+.primary-nav a.is-active {
+  background: #662D90;
+  color: #FFFFFF;
+}
+
+.header-cms-link {
+  border-color: #239C56;
+  color: #239C56;
+}
+.header-cms-link:hover {
+  background: #239C56;
+  color: #FFFFFF;
+}
+
+.mobile-menu-toggle {
+  border-color: #662D90;
+}
+.mobile-menu-toggle span {
+  background: #662D90;
+}
+
+/* Signature highlight pill using #FFD93D -> #239C56 contrast */
+.energi-highlight {
+  background: linear-gradient(95deg, #FFD93D 0%, #239C56 100%);
+  color: #FFFFFF;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.14);
+}
+
+/* Buttons */
+.pill-btn {
+  border-color: #662D90;
+  color: #662D90;
+}
+.pill-btn:hover,
+.pill-btn-hero:hover {
+  background: #239C56;
+  border-color: #239C56;
+  color: #FFFFFF;
+}
+.pill-btn-dark {
+  background: #662D90;
+  border-color: #662D90;
+  color: #FFFFFF;
+}
+.pill-btn-dark:hover {
+  background: #239C56;
+  border-color: #239C56;
+}
+
+/* Statement Cards (Home: Vision, Mission, Value Prop) */
+.statement-card {
+  background: #F7F5FA;
+  border: 1px solid rgba(102, 45, 144, 0.14);
+  border-top: 4px solid #239C56;
+}
+.statement-card-featured {
+  background: #662D90;
+  border-color: #662D90;
+  border-top: 4px solid #FFD93D;
+}
+.statement-card-featured h2,
+.statement-card-featured p {
+  color: #FFFFFF;
+}
+.statement-card-featured .statement-num {
+  color: #FFD93D;
+}
+.statement-num {
+  color: #239C56;
+}
+
+/* About Callout & Hurdles */
+.about-cii-callout {
+  background: rgba(255, 217, 61, 0.22);
+  border-left: 4px solid #239C56;
+  color: #662D90;
+}
+.hurdle-card {
+  border-color: rgba(102, 45, 144, 0.18);
+  border-top: 3px solid #FFD93D;
+}
+.hurdle-num {
+  color: #239C56;
+}
+
+/* Eyebrow rule & Tabs */
+.section-eyebrow-rule h4 {
+  color: #662D90;
+}
+.section-eyebrow-rule span {
+  background: linear-gradient(90deg, #239C56 0%, #FFD93D 100%);
+  height: 2px;
+}
+
+.initiative-tab {
+  color: rgba(102, 45, 144, 0.55);
+}
+.initiative-tab:hover,
+.initiative-tab[aria-selected="true"] {
+  color: #662D90;
+}
+.initiative-tab[aria-selected="true"]::after {
+  border-block-end: 3px solid #239C56;
+}
+.initiative-status {
+  background: #FFD93D;
+  color: #662D90;
+}
+.initiative-media-chip {
+  background: #239C56;
+  color: #FFFFFF;
+}
+.initiative-highlights-pills li {
+  color: #662D90;
+}
+.initiative-highlights-pills li::before {
+  color: #239C56;
+}
+.initiative-brief-toggle summary {
+  color: #239C56;
+}
+.initiative-brief-toggle .initiative-desc {
+  background: #F7F5FA;
+  border-left: 3px solid #FFD93D;
+  color: #662D90;
+}
+
+/* Contact & Footer */
+.contact-form-card {
+  background: #F7F5FA;
+  border: 1px solid rgba(102, 45, 144, 0.14);
+}
+.field input,
+.field select,
+.field textarea {
+  color: #662D90;
+  border-color: rgba(102, 45, 144, 0.28);
+}
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  border-color: #239C56;
+  box-shadow: 0 0 0 3px rgba(35, 156, 86, 0.16);
+}
+.footer-inline-nav {
+  color: #662D90;
+}
+.footer-inline-nav a:hover {
+  color: #239C56;
+}
+.footer-bottom {
+  color: #662D90;
+}
+.toast {
+  background: #662D90;
+  color: #FFFFFF;
+  border-left: 4px solid #FFD93D;
+}

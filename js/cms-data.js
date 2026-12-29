@@ -7,12 +7,12 @@
 (function (global) {
   'use strict';
 
-  const STORAGE_KEY = 'smart_energy_cms_v3';
+  const STORAGE_KEY = 'smart_energy_cms_v4';
   const INQUIRIES_KEY = 'smart_energy_inquiries_v1';
 
   const DEFAULT_CMS_DATA = {
     meta: {
-      version: '3.0.0',
+      version: '4.0.0',
       lastUpdated: new Date().toISOString()
     },
     brand: {
@@ -23,12 +23,12 @@
       adminBarEnabled: false
     },
     theme: {
-      presetName: 'Energi Editorial (Pixelwars)',
-      primaryNavy: '#0A0101',
-      secondaryTeal: '#04022C',
-      accentEmerald: '#3344DD',
-      accentGold: '#ABA234',
-      surfaceLight: '#F7F7F7',
+      presetName: 'Smart Energy Brand',
+      primaryNavy: '#662D90',
+      secondaryTeal: '#239C56',
+      accentEmerald: '#239C56',
+      accentGold: '#FFD93D',
+      surfaceLight: '#F7F5FA',
       fontHeading: 'DM Sans',
       fontBody: 'DM Sans'
     },
