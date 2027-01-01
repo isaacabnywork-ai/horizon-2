@@ -7,12 +7,12 @@
 (function (global) {
   'use strict';
 
-  const STORAGE_KEY = 'smart_energy_cms_v5';
+  const STORAGE_KEY = 'smart_energy_cms_v6';
   const INQUIRIES_KEY = 'smart_energy_inquiries_v1';
 
   const DEFAULT_CMS_DATA = {
     meta: {
-      version: '5.0.0',
+      version: '6.0.0',
       lastUpdated: new Date().toISOString()
     },
     brand: {
@@ -47,7 +47,7 @@
       primaryCtaHref: '#technologies',
       secondaryCtaLabel: 'About Our Approach',
       secondaryCtaHref: '#about',
-      backgroundImage: 'assets/hero-vessel.jpg'
+      backgroundImage: 'assets/green-energy-ship.jpg'
     },
     homeStatements: {
       visionTitle: 'Vision',
@@ -81,24 +81,23 @@
       {
         id: 'wind',
         tabLabel: 'Wind Assisted Propulsion',
-        badge: 'GT Wings · AirWing™ Jet Sail',
+        badge: 'Wind-Assisted Propulsion',
         title: 'Wind Assisted Propulsion System',
-        summary: 'Powered by GT Wings’ AirWing™ — the world’s first commercially available Jet Sail wind propulsion system, engineered by Formula 1 and America’s Cup aerodynamicists to deliver high thrust from a compact, lightweight unit.',
+        summary: 'Modern wind-assisted propulsion systems harness natural wind energy to generate supplementary forward thrust—helping commercial vessels burn less fuel and cut greenhouse gas emissions without disrupting cargo operations.',
         image: 'assets/wind-ship.jpg',
         metrics: [
-          { value: '5–30%', label: 'Fuel & Emissions Reduction' },
-          { value: 'Compact', label: 'Minimal Deck Footprint' },
-          { value: 'LR Verified', label: 'Performance Methodology' }
+          { value: '5–30%', label: 'Indicative Fuel Savings' },
+          { value: 'Retrofit Ready', label: 'Newbuilds & Existing Ships' },
+          { value: 'CII / FuelEU', label: 'Compliance Support' }
         ],
         highlights: [
-          'Patented suction and blowing boundary-layer airflow control maximizes thrust',
-          'Ideal for both retrofits and newbuilds with limited or cluttered deck space',
-          'Automated push-button stowing on port entry keeps cargo operations clear',
-          'Supports IMO, EU ETS, and FuelEU Maritime compliance (Wind Reward Factor)',
-          'Proven at sea on Carisbrooke Shipping’s MV Vectis Progress (AirWing™20)',
-          'Suitable for bulk carriers, tankers, LNG carriers, RoRo, and container ships'
+          'Converts ambient wind into auxiliary propulsive thrust to reduce main-engine load',
+          'Adaptable to both retrofits and newbuild vessels across bulkers, tankers, and cargo ships',
+          'Compact, modular deck footprint designed to keep port and cargo operations clear',
+          'Automated control and stowing adapt smoothly to changing wind and weather conditions',
+          'Supports compliance with IMO targets, EU ETS, and FuelEU Maritime incentives'
         ],
-        details: 'AirWing™ units mount cleanly on deck with a secure foundation linked to vessel power and operate automatically when winds are favorable. High internal rate of return (IRR), strong net present value (NPV), short payback periods, and leasing options help reduce upfront costs while delivering growing savings as fuel and carbon prices rise. Source reference: gtwings.com.'
+        details: 'Wind-assisted propulsion complements conventional marine engines by capturing free, renewable wind power along favorable trade routes. When installed on deck and integrated with automated control software, these systems trim bunker consumption, lower carbon intensity, and strengthen long-term commercial resilience as fuel and carbon prices rise. Actual fuel savings vary depending on vessel design, route wind profile, and operating speed.'
       },
       {
         id: 'pays',
@@ -145,6 +144,7 @@
       }
     ],
     media: [
+      { id: 'm-0', name: 'Green Energy Efficient Ship', url: 'assets/green-energy-ship.jpg', type: 'Built-in' },
       { id: 'm-1', name: 'Hero Ocean Vessel', url: 'assets/hero-vessel.jpg', type: 'Built-in' },
       { id: 'm-2', name: 'Wind Propulsion Ship', url: 'assets/wind-ship.jpg', type: 'Built-in' },
       { id: 'm-3', name: 'Green Energy Smart Port', url: 'assets/green-port.jpg', type: 'Built-in' },

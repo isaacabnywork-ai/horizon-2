@@ -194,161 +194,109 @@
 
   function renderPaysDiagramHTML() {
     return `
-      <div class="pays-framework" aria-label="Blended finance and project diversification can unlock PAYS">
+      <div class="pays-framework" aria-label="How blended finance and diversification unlock PAYS">
         <div class="pays-framework-head">
-          <span class="pays-framework-eyebrow">PAYS Financing Framework</span>
-          <h4>Blended finance and project diversification can unlock PAYS</h4>
+          <span class="pays-framework-eyebrow">PAYS Financing Architecture</span>
+          <h4>Blended finance &amp; project diversification unlock PAYS</h4>
         </div>
 
-        <div class="pays-panels-grid">
-          <!-- Panel 1: Simulations -->
-          <div class="pays-panel">
-            <h5>Simulations provide confidence in expected savings</h5>
-            <div class="pays-sim-stack">
-              <div class="pays-sim-box">
-                <span class="pays-sim-label">Lower Mean Bias</span>
-                <svg viewBox="0 0 220 92" class="pays-svg" aria-label="Distribution curve shifting left to green expected savings">
-                  <line x1="8" y1="82" x2="212" y2="82" stroke="#D8CFE4" stroke-width="1.5"/>
-                  <path d="M22,82 C55,82 78,50 105,22 C125,8 148,42 198,82 Z" fill="#D9D5E2" opacity="0.85"/>
-                  <path d="M16,82 C36,80 54,18 76,18 C98,18 118,58 178,82 Z" fill="#239C56" opacity="0.9"/>
-                  <line x1="112" y1="24" x2="80" y2="24" stroke="#662D90" stroke-width="2.2" marker-end="url(#pays-arrow)"/>
-                  <defs>
-                    <marker id="pays-arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
-                      <path d="M0,0 L6,3 L0,6 Z" fill="#662D90"/>
-                    </marker>
-                  </defs>
-                </svg>
+        <div class="pays-modern-grid">
+          <!-- Step 1: Confidence Through Data -->
+          <div class="pays-mod-card">
+            <span class="pays-step-tag">01 · Predictability</span>
+            <h5>Data tightens savings certainty</h5>
+            <p class="pays-mod-note">Simulations and real-time monitoring reduce both estimation bias and variance.</p>
+
+            <div class="pays-range-list">
+              <div class="pays-range-item">
+                <div class="pays-range-top">
+                  <span>Baseline Estimate</span>
+                  <strong>Wide spread</strong>
+                </div>
+                <div class="pays-range-track">
+                  <div class="pays-range-bar is-wide" style="left:12%; width:76%;"></div>
+                  <div class="pays-range-mid" style="left:56%;"></div>
+                </div>
               </div>
-              <div class="pays-sim-box">
-                <span class="pays-sim-label">Reduced Uncertainty Spread</span>
-                <svg viewBox="0 0 220 92" class="pays-svg" aria-label="Distribution curve narrowing into tighter green confidence band">
-                  <line x1="8" y1="82" x2="212" y2="82" stroke="#D8CFE4" stroke-width="1.5"/>
-                  <path d="M24,82 C62,78 86,28 110,20 C134,28 158,78 196,82 Z" fill="#D9D5E2" opacity="0.85"/>
-                  <path d="M74,82 C88,78 96,12 110,12 C124,12 132,78 146,82 Z" fill="#239C56" opacity="0.92"/>
-                  <line x1="48" y1="44" x2="82" y2="48" stroke="#662D90" stroke-width="2" marker-end="url(#pays-arrow)"/>
-                  <line x1="172" y1="44" x2="138" y2="48" stroke="#662D90" stroke-width="2" marker-end="url(#pays-arrow)"/>
-                </svg>
+
+              <div class="pays-range-item">
+                <div class="pays-range-top">
+                  <span>Verified Simulation</span>
+                  <strong class="is-green">Tight target band</strong>
+                </div>
+                <div class="pays-range-track">
+                  <div class="pays-range-bar is-tight" style="left:28%; width:32%;"></div>
+                  <div class="pays-range-mid is-green" style="left:44%;"></div>
+                </div>
               </div>
             </div>
           </div>
 
-          <!-- Panel 2: Spread & Investor Seniority -->
-          <div class="pays-panel">
-            <h5>Spread defines risk for each investor tier &amp; seniority</h5>
-            <div class="pays-curves-row">
-              <div class="pays-curve-col">
-                <svg viewBox="0 0 60 36" class="pays-curve-svg" aria-hidden="true">
-                  <path d="M4,33 C18,33 22,5 30,5 C38,5 42,33 56,33" fill="none" stroke="#662D90" stroke-width="2"/>
-                  <line x1="30" y1="5" x2="30" y2="33" stroke="#D8CFE4" stroke-dasharray="2,2"/>
-                </svg>
-                <span class="pays-curve-pct">2%</span>
-                <strong>Project A</strong>
+          <!-- Step 2: Risk Diversification Cards -->
+          <div class="pays-mod-card">
+            <span class="pays-step-tag">02 · Diversification</span>
+            <h5>Risk spread matches investor tiers</h5>
+            <p class="pays-mod-note">Blending projects with different return spreads aligns each tranche with the right capital.</p>
+
+            <div class="pays-tier-grid">
+              <div class="pays-tier-col">
+                <div class="pays-spread-meter"><span style="height:24%; background:#662D90;"></span></div>
+                <strong>2%</strong>
+                <small>Project A</small>
+                <div class="pays-pills">
+                  <span class="pays-pill p-senior">Senior</span>
+                </div>
               </div>
-              <div class="pays-curve-col">
-                <svg viewBox="0 0 60 36" class="pays-curve-svg" aria-hidden="true">
-                  <path d="M4,33 C14,33 19,8 30,8 C41,8 46,33 56,33" fill="none" stroke="#662D90" stroke-width="2"/>
-                  <line x1="30" y1="8" x2="30" y2="33" stroke="#D8CFE4" stroke-dasharray="2,2"/>
-                </svg>
-                <span class="pays-curve-pct">4%</span>
-                <strong>Project B</strong>
+              <div class="pays-tier-col">
+                <div class="pays-spread-meter"><span style="height:44%; background:#523082;"></span></div>
+                <strong>4%</strong>
+                <small>Project B</small>
+                <div class="pays-pills">
+                  <span class="pays-pill p-senior">Senior</span>
+                  <span class="pays-pill p-mezz">Mezz.</span>
+                </div>
               </div>
-              <div class="pays-curve-col">
-                <svg viewBox="0 0 60 36" class="pays-curve-svg" aria-hidden="true">
-                  <path d="M4,33 C10,12 18,9 30,9 C42,9 50,12 56,33" fill="none" stroke="#239C56" stroke-width="2"/>
-                  <line x1="30" y1="9" x2="30" y2="33" stroke="#D8CFE4" stroke-dasharray="2,2"/>
-                </svg>
-                <span class="pays-curve-pct">8%</span>
-                <strong>Project C</strong>
+              <div class="pays-tier-col">
+                <div class="pays-spread-meter"><span style="height:70%; background:#239C56;"></span></div>
+                <strong>8%</strong>
+                <small>Project C</small>
+                <div class="pays-pills">
+                  <span class="pays-pill p-senior">Senior</span>
+                  <span class="pays-pill p-mezz">Mezz.</span>
+                  <span class="pays-pill p-eq">Equity</span>
+                </div>
               </div>
-              <div class="pays-curve-col">
-                <svg viewBox="0 0 60 36" class="pays-curve-svg" aria-hidden="true">
-                  <path d="M4,33 C14,31 20,7 30,7 C40,7 44,24 56,33" fill="none" stroke="#FFD93D" stroke-width="2.4"/>
-                  <line x1="30" y1="7" x2="30" y2="33" stroke="#D8CFE4" stroke-dasharray="2,2"/>
-                </svg>
-                <span class="pays-curve-pct">12%</span>
-                <strong>Project D</strong>
+              <div class="pays-tier-col">
+                <div class="pays-spread-meter"><span style="height:96%; background:#FFD93D;"></span></div>
+                <strong>12%</strong>
+                <small>Project D</small>
+                <div class="pays-pills">
+                  <span class="pays-pill p-senior">Senior</span>
+                  <span class="pays-pill p-mezz">Mezz.</span>
+                  <span class="pays-pill p-eq">Equity</span>
+                  <span class="pays-pill p-cat">Catalytic</span>
+                </div>
               </div>
             </div>
-
-            <table class="pays-matrix">
-              <tbody>
-                <tr>
-                  <th>Senior finance</th>
-                  <td><span class="pays-check">✓</span></td>
-                  <td><span class="pays-check">✓</span></td>
-                  <td><span class="pays-check">✓</span></td>
-                  <td><span class="pays-check">✓</span></td>
-                </tr>
-                <tr>
-                  <th>Mezzanine</th>
-                  <td></td>
-                  <td><span class="pays-check">✓</span></td>
-                  <td><span class="pays-check">✓</span></td>
-                  <td><span class="pays-check">✓</span></td>
-                </tr>
-                <tr>
-                  <th>Equity</th>
-                  <td></td>
-                  <td></td>
-                  <td><span class="pays-check">✓</span></td>
-                  <td><span class="pays-check">✓</span></td>
-                </tr>
-                <tr>
-                  <th>Catalytic equity</th>
-                  <td></td>
-                  <td></td>
-                  <td></td>
-                  <td><span class="pays-check is-gold">✓</span></td>
-                </tr>
-              </tbody>
-            </table>
           </div>
 
-          <!-- Panel 3: Security Vessel Capital Stack -->
-          <div class="pays-panel">
-            <h5>Security &amp; Capital Stack</h5>
-            <div class="pays-vessel-wrap">
-              <svg viewBox="0 0 360 155" class="pays-vessel-svg" role="img" aria-label="Vessel capital stack diagram from Senior secured mortgage on the left (lower risk) to First loss on the right (higher risk)">
-                <!-- Bridge & funnel -->
-                <rect x="22" y="32" width="14" height="32" rx="2" fill="#662D90"/>
-                <rect x="40" y="20" width="10" height="44" rx="2" fill="#662D90"/>
-                <rect x="54" y="40" width="12" height="24" rx="2" fill="#662D90"/>
-                <rect x="14" y="60" width="60" height="8" rx="2" fill="#662D90"/>
-                <!-- Tanker domes -->
-                <path d="M22,74 A32,26 0 0,1 86,74 Z" fill="#662D90" opacity="0.88"/>
-                <path d="M90,74 A26,24 0 0,1 142,74 Z" fill="#523082" opacity="0.9"/>
-                <path d="M146,74 A24,24 0 0,1 194,74 Z" fill="#239C56" opacity="0.92"/>
-                <path d="M198,74 A24,24 0 0,1 246,74 Z" fill="#4BB577" opacity="0.9"/>
-                <path d="M250,74 A22,22 0 0,1 294,74 Z" fill="#BFE5CE"/>
-                <!-- Hull segments -->
-                <path d="M10,74 L88,74 L88,118 L24,118 Q12,118 10,74 Z" fill="#662D90"/>
-                <rect x="89" y="74" width="55" height="44" fill="#523082"/>
-                <rect x="145" y="74" width="51" height="44" fill="#239C56"/>
-                <rect x="197" y="74" width="51" height="44" fill="#4BB577"/>
-                <rect x="249" y="74" width="47" height="44" fill="#FFD93D"/>
-                <path d="M297,74 L350,74 Q346,104 334,118 L297,118 Z" fill="#2A1D38"/>
-                <!-- Segment labels -->
-                <text x="51" y="92" text-anchor="middle" font-size="7.5" font-weight="700" fill="#FFFFFF">Senior</text>
-                <text x="51" y="101" text-anchor="middle" font-size="7" fill="#FFFFFF">secured</text>
-                <text x="51" y="110" text-anchor="middle" font-size="7" fill="#FFFFFF">mortgage</text>
+          <!-- Step 3: Capital Stack Ladder -->
+          <div class="pays-mod-card">
+            <span class="pays-step-tag">03 · Security Stack</span>
+            <h5>Structured risk &amp; reward layers</h5>
+            <p class="pays-mod-note">Seniority protects conservative lenders while junior layers absorb early-stage risk.</p>
 
-                <text x="116" y="92" text-anchor="middle" font-size="7.5" font-weight="700" fill="#FFFFFF">Junior</text>
-                <text x="116" y="101" text-anchor="middle" font-size="7" fill="#FFFFFF">secured</text>
-                <text x="116" y="110" text-anchor="middle" font-size="7" fill="#FFFFFF">mortgage</text>
-
-                <text x="170" y="96" text-anchor="middle" font-size="7.5" font-weight="700" fill="#FFFFFF">Mezzanine</text>
-                <text x="170" y="106" text-anchor="middle" font-size="7" fill="#FFFFFF">debt</text>
-
-                <text x="222" y="101" text-anchor="middle" font-size="7.5" font-weight="700" fill="#FFFFFF">Unsecured</text>
-
-                <text x="272" y="101" text-anchor="middle" font-size="8" font-weight="700" fill="#662D90">Equity</text>
-
-                <text x="320" y="101" text-anchor="middle" font-size="7.5" font-weight="700" fill="#FFFFFF">First loss</text>
-
-                <!-- Risk & reward arrow -->
-                <line x1="16" y1="136" x2="340" y2="136" stroke="#662D90" stroke-width="1.8" marker-end="url(#pays-arrow)"/>
-                <text x="180" y="150" text-anchor="middle" font-size="9.5" font-weight="600" fill="#662D90">Risk and reward</text>
-              </svg>
+            <ol class="pays-stack-ladder">
+              <li class="st-1"><span>Senior Secured Mortgage</span><small>Lowest risk</small></li>
+              <li class="st-2"><span>Junior Secured Mortgage</span><small>Priority</small></li>
+              <li class="st-3"><span>Mezzanine Debt</span><small>Balanced</small></li>
+              <li class="st-4"><span>Unsecured</span><small>Moderate</small></li>
+              <li class="st-5"><span>Equity</span><small>Growth</small></li>
+              <li class="st-6"><span>First Loss</span><small>Highest return</small></li>
+            </ol>
+            <div class="pays-stack-axis">
+              <span>← Priority Repayment</span>
+              <span>Higher Risk &amp; Reward →</span>
             </div>
           </div>
         </div>

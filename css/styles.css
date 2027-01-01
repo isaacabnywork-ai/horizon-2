@@ -1724,3 +1724,198 @@ h1, h2, h3, h4, h5,
     width: 28%;
   }
 }
+
+/* ==========================================================================
+   Original PAYS Financing Architecture Visual Styles
+   ========================================================================== */
+.pays-modern-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.15rem;
+}
+.pays-mod-card {
+  background: #FFFFFF;
+  border: 1px solid rgba(102, 45, 144, 0.14);
+  border-top: 4px solid #662D90;
+  border-radius: 14px;
+  padding: 1.35rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+.pays-step-tag {
+  font-family: var(--font-ui);
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #239C56;
+}
+.pays-mod-card h5 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #662D90;
+  margin: 0;
+}
+.pays-mod-note {
+  margin: 0 0 0.45rem;
+  font-size: 0.82rem;
+  line-height: 1.5;
+  color: rgba(102, 45, 144, 0.78);
+}
+
+/* 01: Confidence Range Bars */
+.pays-range-list {
+  display: grid;
+  gap: 1.15rem;
+  margin-top: auto;
+  padding: 1rem 0.9rem;
+  background: #F7F5FA;
+  border-radius: 10px;
+}
+.pays-range-top {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.74rem;
+  color: #662D90;
+  margin-bottom: 0.4rem;
+}
+.pays-range-top strong.is-green {
+  color: #239C56;
+}
+.pays-range-track {
+  position: relative;
+  height: 18px;
+  background: #EAE4F2;
+  border-radius: 999px;
+}
+.pays-range-bar {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  border-radius: 999px;
+}
+.pays-range-bar.is-wide {
+  background: rgba(102, 45, 144, 0.35);
+}
+.pays-range-bar.is-tight {
+  background: #239C56;
+}
+.pays-range-mid {
+  position: absolute;
+  top: -3px;
+  bottom: -3px;
+  width: 3px;
+  background: #662D90;
+  border-radius: 2px;
+}
+.pays-range-mid.is-green {
+  background: #FFD93D;
+  box-shadow: 0 0 0 1px #662D90;
+}
+
+/* 02: Spread & Investor Pills */
+.pays-tier-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.45rem;
+  margin-top: auto;
+}
+.pays-tier-col {
+  background: #F7F5FA;
+  border-radius: 10px;
+  padding: 0.65rem 0.35rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  text-align: center;
+}
+.pays-spread-meter {
+  width: 10px;
+  height: 54px;
+  background: #E7E1EF;
+  border-radius: 99px;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+  margin-bottom: 0.2rem;
+}
+.pays-spread-meter span {
+  display: block;
+  width: 100%;
+  border-radius: 99px;
+}
+.pays-tier-col strong {
+  font-size: 0.8rem;
+  color: #662D90;
+}
+.pays-tier-col small {
+  font-size: 0.64rem;
+  color: rgba(102, 45, 144, 0.72);
+  margin-bottom: 0.2rem;
+}
+.pays-pills {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  width: 100%;
+}
+.pays-pill {
+  display: block;
+  font-size: 0.6rem;
+  font-weight: 700;
+  padding: 0.16rem 0.2rem;
+  border-radius: 5px;
+  text-align: center;
+}
+.pays-pill.p-senior { background: #662D90; color: #FFFFFF; }
+.pays-pill.p-mezz { background: #239C56; color: #FFFFFF; }
+.pays-pill.p-eq { background: #BFE5CE; color: #165C33; }
+.pays-pill.p-cat { background: #FFD93D; color: #662D90; }
+
+/* 03: Capital Stack Ladder */
+.pays-stack-ladder {
+  list-style: none;
+  padding: 0;
+  margin: auto 0 0;
+  display: grid;
+  gap: 0.35rem;
+}
+.pays-stack-ladder li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.44rem 0.75rem;
+  border-radius: 8px;
+  font-size: 0.74rem;
+  font-weight: 600;
+}
+.pays-stack-ladder li small {
+  font-size: 0.64rem;
+  font-weight: 600;
+  opacity: 0.88;
+}
+.pays-stack-ladder li.st-1 { background: #662D90; color: #FFFFFF; }
+.pays-stack-ladder li.st-2 { background: #523082; color: #FFFFFF; }
+.pays-stack-ladder li.st-3 { background: #239C56; color: #FFFFFF; }
+.pays-stack-ladder li.st-4 { background: #4BB577; color: #FFFFFF; }
+.pays-stack-ladder li.st-5 { background: #FFD93D; color: #662D90; }
+.pays-stack-ladder li.st-6 { background: #2A1D38; color: #FFFFFF; }
+
+.pays-stack-axis {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.64rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: rgba(102, 45, 144, 0.72);
+  padding-top: 0.25rem;
+}
+
+@media (max-width: 1080px) {
+  .pays-modern-grid {
+    grid-template-columns: 1fr;
+  }
+}
