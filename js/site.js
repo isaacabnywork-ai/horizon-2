@@ -7,7 +7,7 @@
   'use strict';
 
   let cms = window.MarisCMS.loadCMSData();
-  let activeTechId = 'wind';
+  let activeTechId = 'pays';
 
   function esc(str) {
     return String(str ?? '')
@@ -47,11 +47,13 @@
     const titleEl = document.getElementById('hero-title');
     if (titleEl) {
       let formatted = esc(cms.hero.title);
-      if (/lower fuel\.?\s+profitable/i.test(formatted)) {
+      if (/less fuel\.?\s+more profit/i.test(formatted)) {
+        formatted = formatted.replace(/^(.*?)(less fuel\.?)\s+(more profit\.?)/i, '<span class="hero-line-1">$1<span class="energi-highlight">$2</span></span><br>$3');
+      } else if (/lower fuel\.?\s+profitable/i.test(formatted)) {
         formatted = formatted.replace(/^(.*?)(lower fuel\.?)\s+(profitable)/i, '<span class="hero-line-1">$1<span class="energi-highlight">$2</span></span><br>$3');
       } else {
         formatted = formatted.replace(
-          /(lower fuel|profitable|net-zero|ocean|clean|smart|sustainable)/i,
+          /(less fuel|lower fuel|profitable|net-zero|ocean|clean|smart|sustainable)/i,
           '<span class="energi-highlight">$1</span>'
         );
       }
@@ -80,17 +82,27 @@
 
     // About Section
     const ab = cms.about || {};
-    setText('about-eyebrow', ab.eyebrow || 'About');
+    setText('about-eyebrow', ab.eyebrow || 'About Us');
     setText('about-heading', ab.heading);
     setText('about-lead', ab.lead);
+    const parasEl = document.getElementById('about-paragraphs');
+    if (parasEl) {
+      parasEl.innerHTML = (ab.paragraphs || []).map((p) => `<p class="about-body-p">${esc(p)}</p>`).join('');
+    }
     setText('about-cii', ab.ciiNote);
-    setText('about-transition', ab.transition);
+    const transEl = document.getElementById('about-transition');
+    if (transEl) {
+      transEl.textContent = ab.transition || '';
+      transEl.style.display = ab.transition ? '' : 'none';
+    }
     const aboutImg = document.getElementById('about-img');
     if (aboutImg && ab.image) aboutImg.src = ab.image;
 
     const hurdlesEl = document.getElementById('about-hurdles');
     if (hurdlesEl) {
-      hurdlesEl.innerHTML = (ab.hurdles || []).map((h) => `
+      const hurdles = ab.hurdles || [];
+      hurdlesEl.style.display = hurdles.length ? '' : 'none';
+      hurdlesEl.innerHTML = hurdles.map((h) => `
         <article class="hurdle-card">
           <span class="hurdle-num">${esc(h.number)}</span>
           <h3>${esc(h.title)}</h3>
@@ -121,20 +133,25 @@
     const list = cms.technologies || [];
     if (!list.some((t) => t.id === activeTechId) && list[0]) activeTechId = list[0].id;
 
+    tablist.className = 'tech-boxes-grid';
     tablist.innerHTML = list.map((t, idx) => {
       const selected = t.id === activeTechId;
       return `
         <button
           type="button"
-          class="initiative-tab"
+          class="tech-box-tab"
           role="tab"
           id="tab-${esc(t.id)}"
           data-tab-id="${esc(t.id)}"
           aria-selected="${selected}"
           tabindex="${selected ? '0' : '-1'}"
         >
-          <span class="tab-index">0${idx + 1}</span>
-          ${esc(t.tabLabel)}
+          <span class="tech-box-top">
+            <span class="tech-box-num">0${idx + 1}</span>
+            <span class="tech-box-badge">${esc(t.badge)}</span>
+          </span>
+          <strong class="tech-box-title">${esc(t.tabLabel)}</strong>
+          <span class="tech-box-action">${selected ? 'Viewing details' : 'View details →'}</span>
         </button>
       `;
     }).join('');
@@ -174,7 +191,7 @@
               </div>
               ${detailParagraphs ? `
                 <details class="initiative-brief-toggle">
-                  <summary>${t.id === 'pays' ? 'Read full PAYS overview +' : 'Read technical overview +'}</summary>
+                  <summary>${t.id === 'pays' ? 'Read full Savings-Based Repayment overview +' : 'Read technical overview +'}</summary>
                   <div class="initiative-desc">${detailParagraphs}</div>
                 </details>
               ` : ''}
@@ -194,10 +211,10 @@
 
   function renderPaysDiagramHTML() {
     return `
-      <div class="pays-framework" aria-label="How blended finance and diversification unlock PAYS">
+      <div class="pays-framework" aria-label="How blended finance and diversification unlock the Savings-Based Repayment Scheme">
         <div class="pays-framework-head">
-          <span class="pays-framework-eyebrow">PAYS Financing Architecture</span>
-          <h4>Blended finance &amp; project diversification unlock PAYS</h4>
+          <span class="pays-framework-eyebrow">Savings-Based Repayment Architecture</span>
+          <h4>Blended finance &amp; project diversification unlock repayment</h4>
         </div>
 
         <div class="pays-modern-grid">
@@ -306,13 +323,15 @@
 
   function selectTechTab(tabId, focusTab = false) {
     activeTechId = tabId;
-    const tabs = Array.from(document.querySelectorAll('#tech-tablist .initiative-tab'));
+    const tabs = Array.from(document.querySelectorAll('#tech-tablist .tech-box-tab'));
     const panels = Array.from(document.querySelectorAll('#tech-panels [role="tabpanel"]'));
 
     tabs.forEach((tab) => {
       const active = tab.dataset.tabId === tabId;
       tab.setAttribute('aria-selected', String(active));
       tab.setAttribute('tabindex', active ? '0' : '-1');
+      const action = tab.querySelector('.tech-box-action');
+      if (action) action.textContent = active ? 'Viewing details' : 'View details →';
       if (active) {
         tab.scrollIntoView({ block: 'nearest', inline: 'nearest' });
         if (focusTab) tab.focus();
@@ -325,7 +344,7 @@
   }
 
   function bindTechTabEvents() {
-    const tabs = Array.from(document.querySelectorAll('#tech-tablist .initiative-tab'));
+    const tabs = Array.from(document.querySelectorAll('#tech-tablist .tech-box-tab'));
     const panels = Array.from(document.querySelectorAll('#tech-panels [role="tabpanel"]'));
 
     tabs.forEach((tab, idx) => {
