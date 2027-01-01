@@ -52,39 +52,68 @@
   </div>
 
   <main id="home">
-    <!-- 1. HOME: Editorial Hero + Vision, Mission & Value Proposition -->
-    <section class="hero-editorial" id="section-hero">
-      <div class="container hero-center">
-        <p class="hero-eyebrow" id="hero-eyebrow">Smart Energy Solutions Marine Services Ltd.</p>
-        <h1 class="hero-title" id="hero-title"><span class="hero-line-1">Smarter Energy. <span class="energi-highlight">Less Fuel.</span></span><br>More Profit.</h1>
-        <p class="hero-subtitle" id="hero-subtitle">Practical Savings-Based Repayment Scheme financing, wind-assisted propulsion, and comprehensive marine energy audits—cutting fuel consumption and emissions with measurable commercial returns.</p>
-      </div>
+    <!-- 1. HOME: Dark Navy Split Hero (Green Ship on Right) -->
+    <section class="hero-navy" id="section-hero">
+      <div class="container hero-split">
+        <div class="hero-copy-col">
+          <p class="hero-eyebrow-gold" id="hero-eyebrow">INNOVATION · EFFICIENCY · SUSTAINABILITY</p>
+          <h1 class="hero-title-navy" id="hero-title">
+            <span class="hero-line-white">Smarter Energy. Less Fuel.</span>
+            <span class="hero-line-gold">More Profit.</span>
+          </h1>
+          <p class="hero-subtitle-navy" id="hero-subtitle">Practical Savings-Based Repayment Scheme financing, wind-assisted propulsion, and comprehensive marine energy audits—cutting fuel consumption and emissions with measurable commercial returns.</p>
+          <a href="#technologies" class="hero-gold-btn" id="hero-cta-primary">
+            <span id="hero-cta-primary-text">Explore Our Solutions</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
 
-      <div class="container hero-visual-wrap">
-        <div class="hero-visual-frame">
-          <img id="hero-bg-img" src="assets/hero-vessel.jpg" alt="Modern commercial ocean vessel sailing across calm deep blue sea at dawn" fetchpriority="high">
+        <div class="hero-ship-col">
+          <div class="hero-ship-frame">
+            <img id="hero-bg-img" src="assets/green-energy-ship.jpg" alt="Energy efficient green cargo ship sailing across the ocean" fetchpriority="high">
+          </div>
         </div>
       </div>
+    </section>
 
-      <!-- Vision, Mission & Value Proposition Strip (Inside Home) -->
-      <div class="container statements-wrap" id="section-statements">
-        <div class="statements-grid">
-          <article class="statement-card">
-            <span class="statement-num">01</span>
-            <h2 id="vision-title">Vision</h2>
+    <!-- 3-Box Purpose & Solutions Strip (matches client reference) -->
+    <section class="solutions-boxes-section" id="section-statements">
+      <div class="container">
+        <div class="solutions-boxes-head">
+          <h2>Our Energy Solutions</h2>
+          <p>Technology-driven approaches to smarter, more profitable marine energy management.</p>
+        </div>
+
+        <div class="statements-grid-clean">
+          <article class="solution-box-card">
+            <span class="solution-box-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#239C56" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+            </span>
+            <h3 id="vision-title">Vision</h3>
             <p id="vision-statement"></p>
           </article>
-          <article class="statement-card statement-card-featured">
-            <span class="statement-num">02</span>
-            <h2 id="mission-title">Mission</h2>
+
+          <article class="solution-box-card">
+            <span class="solution-box-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#662D90" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </span>
+            <h3 id="mission-title">Mission</h3>
             <p id="mission-statement"></p>
           </article>
-          <article class="statement-card">
-            <span class="statement-num">03</span>
-            <h2 id="valueprop-title">Value Proposition</h2>
+
+          <article class="solution-box-card">
+            <span class="solution-box-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#E0A800" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h.01a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"/></svg>
+            </span>
+            <h3 id="valueprop-title">Value Proposition</h3>
             <p id="valueprop-statement"></p>
           </article>
         </div>
+      </div>
+
+      <div class="navy-statement-band">
+        <strong>SMART ENERGY SOLUTIONS</strong>
+        <span>Engineering a more efficient tomorrow.</span>
       </div>
     </section>
 

@@ -43,19 +43,14 @@
     setText('footer-brand-name', brandDisplay);
 
     // Hero
-    setText('hero-eyebrow', cms.hero.eyebrow);
+    setText('hero-eyebrow', cms.hero.eyebrow || 'INNOVATION · EFFICIENCY · SUSTAINABILITY');
     const titleEl = document.getElementById('hero-title');
     if (titleEl) {
       let formatted = esc(cms.hero.title);
       if (/less fuel\.?\s+more profit/i.test(formatted)) {
-        formatted = formatted.replace(/^(.*?)(less fuel\.?)\s+(more profit\.?)/i, '<span class="hero-line-1">$1<span class="energi-highlight">$2</span></span><br>$3');
-      } else if (/lower fuel\.?\s+profitable/i.test(formatted)) {
-        formatted = formatted.replace(/^(.*?)(lower fuel\.?)\s+(profitable)/i, '<span class="hero-line-1">$1<span class="energi-highlight">$2</span></span><br>$3');
+        formatted = formatted.replace(/^(.*?less fuel\.?)\s+(more profit\.?)$/i, '<span class="hero-line-white">$1</span><span class="hero-line-gold">$2</span>');
       } else {
-        formatted = formatted.replace(
-          /(less fuel|lower fuel|profitable|net-zero|ocean|clean|smart|sustainable)/i,
-          '<span class="energi-highlight">$1</span>'
-        );
+        formatted = `<span class="hero-line-white">${formatted}</span>`;
       }
       titleEl.innerHTML = formatted;
     }

@@ -7,12 +7,12 @@
 (function (global) {
   'use strict';
 
-  const STORAGE_KEY = 'smart_energy_cms_v7';
+  const STORAGE_KEY = 'smart_energy_cms_v8';
   const INQUIRIES_KEY = 'smart_energy_inquiries_v1';
 
   const DEFAULT_CMS_DATA = {
     meta: {
-      version: '7.0.0',
+      version: '8.0.0',
       lastUpdated: new Date().toISOString()
     },
     brand: {
@@ -40,10 +40,10 @@
       contact: true
     },
     hero: {
-      eyebrow: 'Smart Energy Solutions Marine Services Ltd.',
+      eyebrow: 'INNOVATION · EFFICIENCY · SUSTAINABILITY',
       title: 'Smarter Energy. Less Fuel. More Profit.',
       subtitle: 'Practical Savings-Based Repayment Scheme financing, wind-assisted propulsion, and comprehensive marine energy audits—cutting fuel consumption and emissions with measurable commercial returns.',
-      primaryCtaLabel: 'Energy Technologies',
+      primaryCtaLabel: 'Explore Our Solutions',
       primaryCtaHref: '#technologies',
       secondaryCtaLabel: 'About Our Approach',
       secondaryCtaHref: '#about',
